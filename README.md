@@ -4,7 +4,7 @@
 
 A free Japanese, English and Russian study and translation mod for the **original STEINS;GATE visual novel** on Windows Steam (App 412830). Read two or three languages side by side, use Japanese reading aids and switch modes while the game is running.
 
-[**Download the latest Windows installer**](https://github.com/r314tive/steins-gate-language-study/releases/latest) · [Project website](https://r314tive.github.io/steins-gate-language-study/) · [Руководство Steam (RU)](https://steamcommunity.com/sharedfiles/filedetails/?id=3859051453)
+[**Download the latest Windows installer**](https://github.com/r314tive/steins-gate-language-study/releases/latest) · [Project website](https://r314tive.github.io/steins-gate-language-study/) · [English guide](GUIDE.en.md) · [Руководство Steam (RU)](https://steamcommunity.com/sharedfiles/filedetails/?id=3859051453)
 
 ![Three-language dialogue in native fullscreen STEINS;GATE](docs/assets/trilingual.webp)
 
@@ -20,8 +20,8 @@ A free Japanese, English and Russian study and translation mod for the **origina
 
 1. Install the original Windows Steam game (STEINS;GATE, App 412830).
 2. Download the [latest installer](https://github.com/r314tive/steins-gate-language-study/releases/latest). Choose a separate folder.
-3. Select the pretranslated corpus (**Готовые переводы**) and click **Prepare (Подготовить)**.
-4. Click **Play (Играть)** and choose **ゲームスタート** in the Japanese launcher.
+3. Select English in Setup, keep **Pretranslated corpus · recommended**, and click **Prepare**.
+4. Click **Play** and choose **ゲームスタート** in the Japanese launcher.
 
 Preparation uses your licensed Japanese and English game files. Optional models are intended for rare OCR lines. The ordinary reading experience works offline after preparation. The Windows application requires no separate Python setup.
 
@@ -42,9 +42,9 @@ Preparation uses your licensed Japanese and English game files. Optional models 
 
 ## Translation and testing
 
-The 1.1.0 corpus contains **81,811 unique entries** across JP→RU, JP→EN and EN→RU. Hy-MT3 30B translated with scene context. Coverage, formatting, character names, terminology and semantic similarity for longer passages were checked. Full human literary editing remains ongoing.
+The 1.1 corpus contains **81,811 unique entries** across JP→RU, JP→EN and EN→RU. Hy-MT3 30B translated with scene context. Coverage, formatting, character names, terminology and semantic similarity for longer passages were checked. Full human literary editing is still pending.
 
-Tested: clean offline preparation, all seven modes, twelve real fullscreen layout cases, game menus, and one complete skip playthrough to an ending and the title screen. A missing checkpoint was investigated, native speaker recovery was improved and the affected cases and fullscreen were retested. Compatibility with other STEINS;GATE editions and Steam Deck has not been verified.
+Tested: clean offline preparation, all seven modes, twelve real fullscreen layout cases, game menus, and a complete skip playthrough to an ending and the title screen. Version 1.1.1 resolves combined dialogue loads during phone interactions and keeps the original text visible when a translation is missing. Compatibility with other STEINS;GATE editions and Steam Deck has not been verified.
 
 ## На русском
 
