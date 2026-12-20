@@ -1,15 +1,17 @@
 # STEINS;GATE Language Study — Japanese, English & Russian Translation Mod
 
-Read the original STEINS;GATE visual novel in Japanese, English and Russian. Switch languages as you play, look up Japanese readings and vocabulary, and tailor the dialogue layout to your screen.
+**SGStudy** adds dual subtitles to the original STEINS;GATE visual novel on Steam. Read Japanese and English together, add a Russian translation or show a single language. Look up Japanese readings and vocabulary without leaving the scene.
 
 ## Download and install
 
 - [Latest Windows installer and release notes](https://github.com/r314tive/steins-gate-language-study/releases/latest)
 - [English project website](https://r314tive.github.io/steins-gate-language-study/)
+- [English Steam guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3859409753)
+- [Russian installation guide](https://r314tive.github.io/steins-gate-language-study/ru/)
 - [Russian Steam guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3859051453)
 
 1. Install the original STEINS;GATE on Steam (App 412830) and keep Steam signed in.
-2. Run the SGStudy Setup executable, select English and choose a separate folder for the mod. When updating, select the existing mod folder.
+2. Under **Assets** on the latest release, choose the Windows executable whose name starts with `SGStudy-Setup`. Run it, select English and choose a separate folder for the mod. When updating, select the existing mod folder.
 3. Keep the **Pretranslated corpus · recommended** option and select **Prepare**.
 4. Choose **Play**, then select **ゲームスタート** in the Japanese launcher. The option **画面設定** opens display settings.
 
@@ -17,7 +19,13 @@ The story corpus is included in Setup. Preparation builds a Japanese game copy a
 
 ![Native fullscreen dialogue](docs/assets/trilingual.webp)
 
-## Read in the languages you want
+## How to turn on Japanese and English dual subtitles
+
+At any line, press **Alt+0** for the original Japanese view. Press **Alt+3** to add English alongside it. **Alt+F11** toggles hiragana when Japanese and a translation are both visible. **Alt+F6** opens the word breakdown. Try reading a line before revealing the translation, then press **Alt+F12** to save a useful phrase.
+
+For Japanese and Russian, press **Alt+0** followed by **Alt+2**. From there, press **Alt+1** to keep only Russian. You can also use **Alt+F8** to cycle through all seven modes.
+
+## Language combinations
 
 | Mode | Content |
 |---|---|
