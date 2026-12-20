@@ -54,6 +54,12 @@ During dialogue, press **Alt+0** to start with Japanese alone, then **Alt+3** to
 
 The base corpus contains **81,811 unique entries** across JP→RU, JP→EN and EN→RU. Hy-MT3 30B translated with scene context. Coverage, formatting, character names, terminology and semantic similarity for longer passages were checked.
 
+### 1.1.4 · Russian dialogue and special characters
+
+- Revised 854 Russian entries translated from Japanese and 186 translated from English. Changes include Daru’s wordplay, Kurisu’s explanations of physics, character voices and forum bylines.
+- The dialogue renderer expands special Japanese glyphs and powers of ten after looking up a line. If your font lacks superscripts, the exponent appears in a form such as `10^-24`.
+- Automated replay covered 34,080 script rows in seven modes. We also checked 64 rendering cases, a clean install and an upgrade from 1.1.3 with saved phrases, preferences and the translation cache.
+
 ### 1.1.3 · Phone controls, dialogue and layout
 
 - The keypad instructions fit below the dial pad, clear of the handset, date and TIPS. Phone display codes no longer open empty mail.
@@ -66,6 +72,8 @@ The base corpus contains **81,811 unique entries** across JP→RU, JP→EN and E
 On 1.1.2 a separate skip test covered 107 scenes, reached one ending and returned to the title screen. Steam Deck and other STEINS;GATE editions remain untested.
 
 ## Как включить русский язык в STEINS;GATE
+
+В 1.1.4 обновили 1 040 русских записей и исправили вывод степеней десяти и японского キター. Для обновления закройте игру и SGStudy, укажите установщику папку предыдущей версии мода и снова нажмите «Подготовить».
 
 Для оригинальной новеллы в Steam (App 412830) под Windows x64 скачайте [установщик SGStudy](https://github.com/r314tive/steins-gate-language-study/releases/latest). В разделе **Assets** выберите файл с расширением `.exe`. Запустите его, выберите отдельную папку, оставьте «Готовые переводы» и нажмите «Подготовить». Нажмите «Играть», затем **ゲームスタート**.
 

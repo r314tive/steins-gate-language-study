@@ -66,7 +66,9 @@ Layout and language preferences are saved. The study log provides hiragana and H
 
 SGStudy includes 81,811 unique pretranslated entries across JP→RU, JP→EN and EN→RU. Hy-MT3 30B translated with scene context. Coverage, formatting, character names, terminology and semantic similarity for longer passages were checked.
 
-In 1.1.3 we tested 34,080 unique script rows in seven modes, 19 fullscreen cases, both phone keypad sequences, the title and configuration menus, and upgrading from 1.1.2. The latest update keeps dialling instructions clear of the phone controls and revises 1,542 Russian entries. A separate skip run on 1.1.2 reached an ending and returned to the title screen after 107 scenes.
+In 1.1.4 we revised 1,040 Russian entries and fixed the display of exponents and special Japanese characters. We replayed 34,080 unique script rows in seven modes and tested both a clean install and an upgrade from 1.1.3. To update, close the game and SGStudy, run the installer in your existing mod folder and choose **Prepare** again.
+
+On 1.1.3 we tested 19 fullscreen cases, both phone keypad sequences, the title and configuration menus. A separate skip run on 1.1.2 reached an ending and returned to the title screen after 107 scenes.
 
 For bugs or translation feedback, use [GitHub Issues](https://github.com/r314tive/steins-gate-language-study/issues). Please include the mod version, scene, language mode, display resolution and a screenshot if possible.
 
