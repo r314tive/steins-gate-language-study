@@ -10,6 +10,8 @@
 
 [**Как установить русификатор**](https://r314tive.github.io/steins-gate-language-study/ru/#install) · [Режимы и клавиши](https://r314tive.github.io/steins-gate-language-study/ru/#controls) · [Руководство Steam (RU)](https://steamcommunity.com/sharedfiles/filedetails/?id=3859051453)
 
+**27-second demo** · [Watch with English instructions](https://r314tive.github.io/steins-gate-language-study/#demo) · [Смотреть с русскими подсказками](https://r314tive.github.io/steins-gate-language-study/ru/#demo)
+
 ![Three-language dialogue in native fullscreen STEINS;GATE](docs/assets/trilingual.webp)
 
 ## Features
