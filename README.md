@@ -42,7 +42,7 @@ Preparation uses your licensed Japanese and English game files. Optional models 
 
 ## Translation and testing
 
-The 1.1 corpus contains **81,811 unique entries** across JP→RU, JP→EN and EN→RU. Hy-MT3 30B translated with scene context. Coverage, formatting, character names, terminology and semantic similarity for longer passages were checked. Full human literary editing is still pending.
+The 1.1 corpus contains **81,811 unique entries** across JP→RU, JP→EN and EN→RU. Hy-MT3 30B translated with scene context. Coverage, formatting, character names, terminology and semantic similarity for longer passages were checked.
 
 Tested: clean offline preparation, all seven modes, twelve real fullscreen layout cases, game menus, and a complete skip playthrough to an ending and the title screen. Version 1.1.1 resolves combined dialogue loads during phone interactions and keeps the original text visible when a translation is missing. Compatibility with other STEINS;GATE editions and Steam Deck has not been verified.
 

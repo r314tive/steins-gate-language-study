@@ -56,7 +56,7 @@ Layout and language preferences are saved. The study log provides hiragana and H
 
 ## Translation quality, compatibility and feedback
 
-SGStudy includes 81,811 unique pretranslated entries across JP→RU, JP→EN and EN→RU. Hy-MT3 30B translated with scene context. Coverage, formatting, character names, terminology and semantic similarity for longer passages were checked. Full human literary editing is still pending.
+SGStudy includes 81,811 unique pretranslated entries across JP→RU, JP→EN and EN→RU. Hy-MT3 30B translated with scene context. Coverage, formatting, character names, terminology and semantic similarity for longer passages were checked.
 
 The Windows Steam edition was tested with an offline installation, twelve real fullscreen layout cases, all seven modes, menus and a full skip playthrough to an ending and a return to the title screen. Version 1.1.1 improves combined dialogue handling during phone interactions and includes an English setup and layout interface.
 
