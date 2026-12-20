@@ -9,7 +9,7 @@ Read the original STEINS;GATE visual novel in Japanese, English and Russian. Swi
 - [Russian Steam guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3859051453)
 
 1. Install the original STEINS;GATE on Steam (App 412830) and keep Steam signed in.
-2. Run the SGStudy Setup executable, select English and choose a separate folder for the mod.
+2. Run the SGStudy Setup executable, select English and choose a separate folder for the mod. When updating, select the existing mod folder.
 3. Keep the **Pretranslated corpus · recommended** option and select **Prepare**.
 4. Choose **Play**, then select **ゲームスタート** in the Japanese launcher. The option **画面設定** opens display settings.
 
@@ -58,7 +58,7 @@ Layout and language preferences are saved. The study log provides hiragana and H
 
 SGStudy includes 81,811 unique pretranslated entries across JP→RU, JP→EN and EN→RU. Hy-MT3 30B translated with scene context. Coverage, formatting, character names, terminology and semantic similarity for longer passages were checked.
 
-The Windows Steam edition was tested with an offline installation, twelve real fullscreen layout cases, all seven modes, menus and a full skip playthrough to an ending and a return to the title screen. Version 1.1.1 improves combined dialogue handling during phone interactions and includes an English setup and layout interface.
+In 1.1.3 we tested 34,080 unique script rows in seven modes, 19 fullscreen cases, both phone keypad sequences, the title and configuration menus, and upgrading from 1.1.2. The latest update keeps dialling instructions clear of the phone controls and revises 1,542 Russian entries. A separate skip run on 1.1.2 reached an ending and returned to the title screen after 107 scenes.
 
 For bugs or translation feedback, use [GitHub Issues](https://github.com/r314tive/steins-gate-language-study/issues). Please include the mod version, scene, language mode, display resolution and a screenshot if possible.
 
