@@ -10,7 +10,7 @@ A free Japanese, English and Russian study and translation mod for the **origina
 
 ## Features
 
-- **Seven live modes:** JP, RU, EN, JP+RU, JP+EN, EN+RU and JP+RU+EN.
+- **Seven live modes** · JP, RU, EN, JP+RU, JP+EN, EN+RU and JP+RU+EN.
 - Direct Japanese→Russian, matched official English, direct Japanese→English for unmatched lines, and independent English→Russian translations.
 - Native in-game dialogue rendering, full-frame fullscreen and adjustable text layout, font size, opacity, columns and expansion.
 - Hiragana, Hepburn romanization, vocabulary and morphological analysis, dialogue history and saved phrases.
@@ -19,7 +19,7 @@ A free Japanese, English and Russian study and translation mod for the **origina
 ## Install
 
 1. Install the original Windows Steam game (STEINS;GATE, App 412830).
-2. Download the [latest installer](https://github.com/r314tive/steins-gate-language-study/releases/latest). Choose a separate folder.
+2. Download the [latest installer](https://github.com/r314tive/steins-gate-language-study/releases/latest). Choose a separate folder for a new installation or select your existing mod folder to update.
 3. Select English in Setup, keep **Pretranslated corpus · recommended**, and click **Prepare**.
 4. Click **Play** and choose **ゲームスタート** in the Japanese launcher.
 
@@ -42,9 +42,18 @@ Preparation uses your licensed Japanese and English game files. Optional models 
 
 ## Translation and testing
 
-The 1.1 corpus contains **81,811 unique entries** across JP→RU, JP→EN and EN→RU. Hy-MT3 30B translated with scene context. Coverage, formatting, character names, terminology and semantic similarity for longer passages were checked.
+The base corpus contains **81,811 unique entries** across JP→RU, JP→EN and EN→RU. Hy-MT3 30B translated with scene context. Coverage, formatting, character names, terminology and semantic similarity for longer passages were checked.
 
-Tested: clean offline preparation, all seven modes, twelve real fullscreen layout cases, game menus, and a complete skip playthrough to an ending and the title screen. Version 1.1.1 resolves combined dialogue loads during phone interactions and keeps the original text visible when a translation is missing. Compatibility with other STEINS;GATE editions and Steam Deck has not been verified.
+### 1.1.3 · Phone controls, dialogue and layout
+
+- The keypad instructions fit below the dial pad, clear of the handset, date and TIPS. Phone display codes no longer open empty mail.
+- This update revises 1,542 Russian entries for dialogue context, character voice, grammar and terminology.
+- Character names and particle pronunciations now use the same readings in the dialogue box and study view. Scrolling keeps whole lines visible.
+- We replayed **34,080 unique script rows** through all seven language modes, covering 190 script files. All 238,560 controller checks passed.
+- We tested 19 cases in the game at 1920×1080 fullscreen, including long dialogue, history, word analysis, scrolling and restoring the original Japanese view. The rendering tests also cover six resolutions from 800×450 to 3840×2160.
+- The installer supports upgrading from 1.1.2 in the same mod folder. Study preferences, saved phrases and cached translations are preserved.
+
+On 1.1.2 a separate skip test covered 107 scenes, reached one ending and returned to the title screen. Steam Deck and other STEINS;GATE editions remain untested.
 
 ## На русском
 
