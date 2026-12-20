@@ -19,6 +19,12 @@ The story corpus is included in Setup. Preparation builds a Japanese game copy a
 
 ![Native fullscreen dialogue](docs/assets/trilingual.webp)
 
+## Fullscreen and shortcuts in 1.1.6
+
+Start **SG Language Study → Play**. In the Japanese launcher open **画面設定** (Screen Settings), select **フルスクリーン** (Fullscreen), confirm with **決定** and choose **ゲームスタート**. With the game active, press **Alt+F1** to open layout settings and press it again to close them. Shortcuts also work in windowed mode.
+
+If the game cannot fit the translated text at your aspect ratio, SGStudy keeps the original dialogue and makes room for a translation strip below the scene. Use **Alt+F2** to switch layouts and **Alt+Page Down** or **Alt+Page Up** to scroll long lines.
+
 ## How to turn on Japanese and English dual subtitles
 
 At any line, press **Alt+0** for the original Japanese view. Press **Alt+3** to add English alongside it. **Alt+F11** toggles hiragana when Japanese and a translation are both visible. **Alt+F6** opens the word breakdown. Try reading a line before revealing the translation, then press **Alt+F12** to save a useful phrase.

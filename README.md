@@ -54,6 +54,12 @@ During dialogue, press **Alt+0** to start with Japanese alone, then **Alt+3** to
 
 The base corpus contains **81,811 unique entries** across JP→RU, JP→EN and EN→RU. Hy-MT3 30B translated with scene context. Coverage, formatting, character names, terminology and semantic similarity for longer passages were checked.
 
+### 1.1.6 · Fullscreen and shortcuts
+
+- Start **SG Language Study → Play**. In the Japanese launcher choose **画面設定 → フルスクリーン → 決定 → ゲームスタート**. Press **Alt+F1** in the game to open or close layout settings. These controls also work in windowed mode.
+- SGStudy keeps track of the game window during startup and display changes. Short Alt shortcuts are queued between controller updates. If the game cannot place dialogue reliably at the current aspect ratio, it keeps the original text and fits a translation strip below the scene. **Alt+F2** switches layouts manually.
+- To update, close the game and SGStudy, install in your existing SGStudy folder and choose **Prepare**. Your preferences, saved phrases and translation cache carry over from 1.1.5.
+
 ### 1.1.5 · Russian story revision
 
 - We checked dialogue and narration against the original Japanese across all branches, covering 32,317 appearances in 175 story files, including repeated scenes.
@@ -78,6 +84,8 @@ The base corpus contains **81,811 unique entries** across JP→RU, JP→EN and E
 On 1.1.2 a separate skip test covered 107 scenes, reached one ending and returned to the title screen. Steam Deck and other STEINS;GATE editions remain untested.
 
 ## Как включить русский язык в STEINS;GATE
+
+В 1.1.6 исправили пропуски горячих клавиш и восстановление связи с окном игры. Для полного экрана откройте **SG Language Study → Играть**, затем **画面設定 → フルスクリーン → 決定 → ゲームスタート**. В игре нажмите **Alt+F1** для проверки управления. **Alt+F2** переносит перевод в полосу под кадром. Это помогает, если пропорции экрана отличаются от 16∶9.
 
 В 1.1.5 сверили реплики и авторский текст всех сюжетных веток с японским оригиналом. Внесли правки в 20 968 записей. Для чтения в новой редакции выбирайте RU, JP + RU или JP + RU + EN. Для обновления закройте игру и SGStudy, укажите установщику папку предыдущей версии мода и снова нажмите «Подготовить».
 
