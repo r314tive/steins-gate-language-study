@@ -66,7 +66,7 @@ Layout and language preferences are saved. The study log provides hiragana and H
 
 SGStudy includes 81,811 unique pretranslated entries across JP→RU, JP→EN and EN→RU. Hy-MT3 30B translated with scene context. Coverage, formatting, character names, terminology and semantic similarity for longer passages were checked.
 
-In 1.1.4 we revised 1,040 Russian entries and fixed the display of exponents and special Japanese characters. We replayed 34,080 unique script rows in seven modes and tested both a clean install and an upgrade from 1.1.3. To update, close the game and SGStudy, run the installer in your existing mod folder and choose **Prepare** again.
+Version 1.1.5 revises 20,968 entries after a line-by-line check of the Russian story against the original Japanese. Read this revision in RU, JP + RU or JP + RU + EN. We replayed 34,080 unique script rows in seven modes and tested both a clean install and an upgrade from 1.1.4. To update, close the game and SGStudy, run the installer in your existing mod folder and choose **Prepare** again.
 
 On 1.1.3 we tested 19 fullscreen cases, both phone keypad sequences, the title and configuration menus. A separate skip run on 1.1.2 reached an ending and returned to the title screen after 107 scenes.
 

@@ -54,6 +54,12 @@ During dialogue, press **Alt+0** to start with Japanese alone, then **Alt+3** to
 
 The base corpus contains **81,811 unique entries** across JP→RU, JP→EN and EN→RU. Hy-MT3 30B translated with scene context. Coverage, formatting, character names, terminology and semantic similarity for longer passages were checked.
 
+### 1.1.5 · Russian story revision
+
+- We checked dialogue and narration against the original Japanese across all branches, covering 32,317 appearances in 175 story files, including repeated scenes.
+- Updated 20,968 entries. Changes include character voices, forms of address, wordplay, scientific terms and links between scenes. Use RU, JP + RU or JP + RU + EN to read the revised text. EN + RU uses the separate English-based translation.
+- Replayed 34,080 unique script rows in seven modes. A clean installation and an upgrade from 1.1.4 passed checks for offline use, preferences and saved phrases.
+
 ### 1.1.4 · Russian dialogue and special characters
 
 - Revised 854 Russian entries translated from Japanese and 186 translated from English. Changes include Daru’s wordplay, Kurisu’s explanations of physics, character voices and forum bylines.
@@ -73,7 +79,7 @@ On 1.1.2 a separate skip test covered 107 scenes, reached one ending and returne
 
 ## Как включить русский язык в STEINS;GATE
 
-В 1.1.4 обновили 1 040 русских записей и исправили вывод степеней десяти и японского キター. Для обновления закройте игру и SGStudy, укажите установщику папку предыдущей версии мода и снова нажмите «Подготовить».
+В 1.1.5 сверили реплики и авторский текст всех сюжетных веток с японским оригиналом. Внесли правки в 20 968 записей. Для чтения в новой редакции выбирайте RU, JP + RU или JP + RU + EN. Для обновления закройте игру и SGStudy, укажите установщику папку предыдущей версии мода и снова нажмите «Подготовить».
 
 Для оригинальной новеллы в Steam (App 412830) под Windows x64 скачайте [установщик SGStudy](https://github.com/r314tive/steins-gate-language-study/releases/latest). В разделе **Assets** выберите файл с расширением `.exe`. Запустите его, выберите отдельную папку, оставьте «Готовые переводы» и нажмите «Подготовить». Нажмите «Играть», затем **ゲームスタート**.
 
