@@ -1,44 +1,61 @@
-# STEINS;GATE Language Study
+<img src="docs/assets/icon.png" width="84" align="right" alt="SGStudy icon">
 
-A language-learning mod for the original STEINS;GATE (Steam, App ID 412830) by r314tive. Japanese, Russian and English can be displayed together or individually in the native MAGES dialogue window.
+# SGStudy · STEINS;GATE Language Study
 
-**[Скачать установщик / Download installer](https://github.com/r314tive/steins-gate-language-study/releases/latest)**
+A free Japanese, English and Russian study and translation mod for the **original STEINS;GATE visual novel** on Windows Steam (App 412830). Read two or three languages side by side, use Japanese reading aids and switch modes while the game is running.
 
-## Установка
+[**Download the latest Windows installer**](https://github.com/r314tive/steins-gate-language-study/releases/latest) · [Project website](https://r314tive.github.io/steins-gate-language-study/) · [Руководство Steam (RU)](https://steamcommunity.com/sharedfiles/filedetails/?id=3859051453)
 
-1. Установите оригинальную STEINS;GATE в Steam.
-2. Запустите SGStudy-Setup-1.1.0.exe. Выберите отдельную папку, оставьте «Готовые переводы» и нажмите «Подготовить».
-3. Нажмите «Играть». В японском лаунчере выберите ゲームスタート.
+![Three-language dialogue in native fullscreen STEINS;GATE](docs/assets/trilingual.webp)
 
-Все игровые переводы входят в установщик. Первичная подготовка использует японский и английский языковые пакеты вашей игры, а затем чтение работает локально. Дополнительная модель служит для редких OCR-строк.
+## Features
 
-## Возможности
+- **Seven live modes:** JP, RU, EN, JP+RU, JP+EN, EN+RU and JP+RU+EN.
+- Direct Japanese→Russian, matched official English, direct Japanese→English for unmatched lines, and independent English→Russian translations.
+- Native in-game dialogue rendering, full-frame fullscreen and adjustable text layout, font size, opacity, columns and expansion.
+- Hiragana, Hepburn romanization, vocabulary and morphological analysis, dialogue history and saved phrases.
+- Pretranslated offline corpus. No language model download is needed for normal story reading.
 
-- JP, RU, EN, JP+RU, JP+EN, EN+RU, JP+RU+EN.
-- Прямой JP→RU, официальный английский при точном соответствии, прямой JP→EN для остальных реплик и независимый EN→RU.
-- Чтение при полном размере игрового кадра, включая fullscreen. Умное размещение текста, регулируемый шрифт, порядок языков и расширение родной диалоговой текстуры.
-- Хирагана, Hepburn, морфология, словарь, история и сохранение фраз.
-- Подписи интерфейса и дополнительный OCR для графического текста.
+## Install
 
-## Управление
+1. Install the original Windows Steam game (STEINS;GATE, App 412830).
+2. Download the [latest installer](https://github.com/r314tive/steins-gate-language-study/releases/latest). Choose a separate folder.
+3. Select the pretranslated corpus (**Готовые переводы**) and click **Prepare (Подготовить)**.
+4. Click **Play (Играть)** and choose **ゲームスタート** in the Japanese launcher.
 
-| Клавиши | Действие |
-|---|---|
-| Alt+1 / Alt+2 / Alt+3 | JP / RU / EN |
-| Alt+0 | Штатный японский режим |
-| Alt+F8 | Следующая языковая комбинация |
-| Alt+F1 | Настройки оформления |
-| Alt+↑/↓ / Alt+←/→ | Выбор параметра / изменение |
-| Alt+F5 / Alt+F6 | Журнал / разбор |
-| Alt+F9 | Скрыть / вернуть перевод |
-| Alt+F10 / Alt+F11 | OCR / хирагана |
-| Alt+PgUp/PgDn | Прокрутка |
-| Alt+F12 | Сохранить фразу |
+Preparation uses your licensed Japanese and English game files. Optional models are intended for rare OCR lines. The ordinary reading experience works offline after preparation. The Windows application requires no separate Python setup.
 
-## English
+## Keyboard shortcuts
 
-Requires the original Windows Steam game. Install the release in a separate folder, choose the pretranslated corpus, then prepare and launch. The installer uses your licensed language files to build its local official English index. Russian dialogue is available without downloading a language model. Alt+1/2/3 toggle Japanese/Russian/English, Alt+0 restores the standard Japanese view, Alt+F1 opens text layout settings and Alt+F6 opens the study log.
+| Shortcut | Action |
+| --- | --- |
+| Alt+1 / Alt+2 / Alt+3 | Toggle Japanese, Russian, English |
+| Alt+0 | Restore the original Japanese view |
+| Alt+F8 | Cycle language combinations |
+| Alt+F1 | Layout settings |
+| Alt+↑/↓ / Alt+←/→ | Select a setting / change its value |
+| Alt+F5 / Alt+F6 | Dialogue history / analysis |
+| Alt+F9 | Hide or restore the mod |
+| Alt+F10 / Alt+F11 | Manual OCR / hiragana |
+| Alt+PgUp / Alt+PgDn | Scroll |
+| Alt+F12 | Save phrase |
 
-The corpus was generated with Hy-MT3 30B using scene context, checked for coverage, name and terminology consistency, and screened for semantic outliers. Full manual literary review of the entire novel remains a separate task.
+## Translation and testing
 
-This independent fan project requires a legally acquired copy of STEINS;GATE. Components and credits are documented in the installer README.
+The 1.1.0 corpus contains **81,811 unique entries** across JP→RU, JP→EN and EN→RU. Hy-MT3 30B translated with scene context. Coverage, formatting, character names, terminology and semantic similarity for longer passages were checked. Full human literary editing remains ongoing.
+
+Tested: clean offline preparation, all seven modes, twelve real fullscreen layout cases, game menus, and one complete skip playthrough to an ending and the title screen. A missing checkpoint was investigated, native speaker recovery was improved and the affected cases and fullscreen were retested. Compatibility with other STEINS;GATE editions and Steam Deck has not been verified.
+
+## На русском
+
+**SGStudy** позволяет читать оригинальную STEINS;GATE в японском, русском и английском языковых режимах, переключать их во время диалога, изучать хирагану и ромадзи, сохранять фразы и раскрывать разбор японского текста. Все основные переводы уже входят в установщик.
+
+- [Скачать мод](https://github.com/r314tive/steins-gate-language-study/releases/latest)
+- [Русскоязычный сайт](https://r314tive.github.io/steins-gate-language-study/ru/)
+- [Руководство Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3859051453)
+
+## Feedback and credits
+
+Report issues in [GitHub Issues](https://github.com/r314tive/steins-gate-language-study/issues). A screenshot, scene, language mode, resolution and the release version are helpful.
+
+SGStudy is an independent fan project by **r314tive**. A legally acquired copy of the original STEINS;GATE is required. The installer README contains credits and third-party component notices. Game artwork, characters and game assets belong to their respective rights holders.

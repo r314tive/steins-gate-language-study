@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://r314tive.github.io/steins-gate-language-study/sitemap.xml
