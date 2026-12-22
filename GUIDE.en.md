@@ -1,81 +1,131 @@
-# STEINS;GATE Language Study — Japanese, English & Russian Translation Mod
+<p align="center">
+  <a href="README.md">[ SGStudy ]</a>
+  <a href="https://r314tive.github.io/steins-gate-language-study/#preview">[ Preview ]</a>
+  <a href="https://github.com/r314tive/steins-gate-language-study/releases/latest"><strong>[ Download ]</strong></a>
+  &nbsp; · &nbsp; Steam
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3859409753">[ EN ]</a>
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3859051453">[ RU ]</a>
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3860665101">[ 日本語 ]</a>
+</p>
 
-**SGStudy** adds dual subtitles to the original STEINS;GATE visual novel on Steam. Read Japanese and English together, add a Russian translation or show a single language. Look up Japanese readings and vocabulary without leaving the scene.
+# STEINS;GATE Language Study · Player guide
+
+**SGStudy** adds Japanese, English and Russian dual subtitles to the original STEINS;GATE visual novel. This guide takes you from the installer to reading your first line, checking its pronunciation and saving it for later.
+
+[Install](#download-and-install) · [First scene](#try-the-opening-scene) · [Seven combinations](#language-combinations) · [Controls](#keyboard-controls-and-study-tools) · [Troubleshooting](#fullscreen-and-shortcuts)
+
+[English website](https://r314tive.github.io/steins-gate-language-study/) · [Установка на русском](https://r314tive.github.io/steins-gate-language-study/ru/#install) · [日本語での導入と使い方](https://r314tive.github.io/steins-gate-language-study/#ja)
 
 ## Download and install
 
-- [Latest Windows installer and release notes](https://github.com/r314tive/steins-gate-language-study/releases/latest)
-- [English project website](https://r314tive.github.io/steins-gate-language-study/)
-- [English Steam guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3859409753)
-- [Russian installation guide](https://r314tive.github.io/steins-gate-language-study/ru/)
-- [Russian Steam guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3859051453)
+You'll need the original [STEINS;GATE on Steam](https://store.steampowered.com/app/412830/) (2016, App 412830) and Windows 10 or 11 x64. STEINS;GATE ELITE is unsupported.
 
-1. Install the original STEINS;GATE on Steam (App 412830) and keep Steam signed in.
-2. Under **Assets** on the latest release, choose the Windows executable whose name starts with `SGStudy-Setup`. Run it, select English and choose a separate folder for the mod. When updating, select the existing mod folder.
-3. Keep the **Pretranslated corpus · recommended** option and select **Prepare**.
-4. Choose **Play**, then select **ゲームスタート** in the Japanese launcher. The option **画面設定** opens display settings.
+1. Install the game, then close it. Keep Steam running and signed in.
+2. On the [latest release](https://github.com/r314tive/steins-gate-language-study/releases/latest), open **Assets** and run the `.exe` starting with `SGStudy-Setup`. Choose English and a short path outside the game folder, such as `D:\SGStudy`.
+3. Leave **Pretranslated corpus · recommended** selected. Click **Prepare**. Keep the internet connected for LunaHook and any missing Steam language packs.
+4. Choose **Play**, then **ゲームスタート** in the Japanese launcher. For later sessions, start **SG Language Study** with Steam running.
 
-The story corpus is included in Setup. Preparation builds a Japanese game copy and an English dialogue index using your own Steam files. Normal reading works offline after preparation. Optional local models are available for additional OCR translation.
+Preparation creates a Japanese game copy and an English dialogue index from your own Steam files. Allow about **6.6 GB for the game copy** plus room for any downloads. The installer includes the story translations. You can read offline after setup. Extra models are optional for text detected in images.
 
-![Native fullscreen dialogue](docs/assets/trilingual.webp)
-
-## Fullscreen and shortcuts in 1.1.6
-
-Start **SG Language Study → Play**. In the Japanese launcher open **画面設定** (Screen Settings), select **フルスクリーン** (Fullscreen), confirm with **決定** and choose **ゲームスタート**. With the game active, press **Alt+F1** to open layout settings and press it again to close them. Shortcuts also work in windowed mode.
-
-If the game cannot fit the translated text at your aspect ratio, SGStudy keeps the original dialogue and makes room for a translation strip below the scene. Use **Alt+F2** to switch layouts and **Alt+Page Down** or **Alt+Page Up** to scroll long lines.
+**To update**, close the game and SGStudy. Run the new installer, choose your existing mod folder and click **Prepare** again. The test upgrade from 1.2.1 to 1.2.2 kept study settings, layout preferences, saved phrases and cached translations.
 
 ## How to turn on Japanese and English dual subtitles
 
-At any line, press **Alt+0** for the original Japanese view. Press **Alt+3** to add English alongside it. **Alt+F11** toggles hiragana when Japanese and a translation are both visible. **Alt+F6** opens the word breakdown. Try reading a line before revealing the translation, then press **Alt+F12** to save a useful phrase.
+In Standard mode, press **Alt+0** during dialogue. You should see the original Japanese. Press **Alt+3** to add English. Press it again to hide English when you want to test yourself.
 
-For Japanese and Russian, press **Alt+0** followed by **Alt+2**. From there, press **Alt+1** to keep only Russian. You can also use **Alt+F8** to cycle through all seven modes.
+For Japanese with Russian, start with **Alt+0**, then press **Alt+2**. Add English with **Alt+3** to see all three languages. [Try switching languages on the site](https://r314tive.github.io/steins-gate-language-study/#preview) or [watch the 27-second demo](https://r314tive.github.io/steins-gate-language-study/#demo).
+
+![A longer line in fullscreen with Japanese, hiragana, Russian and English in the original dialogue box](docs/assets/trilingual.webp)
+
+## Try the opening scene
+
+When you see **右耳**, press **Alt+F6**. Scroll with the mouse wheel. The panel groups repeated words and gives a reading for the full line at the bottom.
+
+| In the line | Reading | What to listen for |
+| --- | --- | --- |
+| 右耳 | みぎみみ · migi mimi | 右 means “right” and 耳 means “ear.” |
+| 通話口から | つうわぐちから · tsuuwaguchi kara | “From the phone receiver.” Here 口 sounds like *guchi*. から tells you where the sound comes from. |
+
+**New to kana?** Close the panel with **Alt+F6**. With Japanese and a translation visible, **Alt+F11** toggles hiragana. Open **Alt+F1 → Pronunciation** and choose romaji, Cyrillic or both. For example, 学校 → がっこう → *gakkou* → гаккоː. The small っ adds a beat before *k*. The ː marks a long vowel. As particles, は, へ and を sound like *wa*, *e* and *o*. Listen to the voice acting for pitch and timing.
+
+**Try it from memory.** Hide English with **Alt+3**, set Pronunciation to **Hide** and turn off hiragana if needed. Read the next line, then check it with **Alt+F6**. Save a phrase with **Alt+F12**. You'll find it in `saved_phrases_v2.tsv` in your SGStudy folder.
+
+<details>
+<summary><strong>Why do the same kanji sound different later?</strong></summary>
+
+- In the line about a drop of sweat, the script reads **一滴** as **ひとしずく** (*hitoshizuku*). Later, **一滴も** with a negative verb means “not a single drop.” In that line 一滴 is **いってき** (*itteki*).
+- **額** is **ひたい** (*hitai*, forehead) when someone wipes away sweat and **がく** (*gaku*, amount) when the conversation turns to money.
+- **何分** is **なんぷん** (*nanpun*) in a question about minutes. Adding **ぐらい** makes the question approximate.
+- **予定通り** means “as planned.” Listen for the change from と to ど in **よていどおり** (*yoteidoori*).
+
+SGStudy uses the readings provided by the script and estimates the rest. The estimates and automatic dictionary matches can be wrong.
+
+</details>
+
+## Learn English or Russian with Japanese explanations
+
+If you choose **日本語** in Setup and have no saved settings, SGStudy starts with English above Japanese. You can switch study modes from any setup language.
+
+1. Open **Alt+F1**. On the first row, starting from Standard, use **Alt+→** for **英語を学ぶ** (English) or **Alt+←** for **ロシア語を学ぶ** (Russian). Close settings with **Alt+F1**.
+2. Press **Alt+1** to hide Japanese. **Alt+F11** reveals the original for this line. Press it again or advance to hide the original.
+3. **Alt+F6** shows both texts and any Japanese notes. For example, **ни звука** means **物音ひとつない**. Some Russian headwords show stress. Some lines have no notes.
+4. Choose **通常** on the first row to return to Standard. Each mode remembers its own layout.
 
 ## Language combinations
 
-| Mode | Content |
-|---|---|
-| JP | Original Japanese view |
-| RU | Direct Japanese-to-Russian dialogue |
-| EN | English dialogue |
-| JP + RU | Original Japanese and direct Russian |
-| JP + EN | Original Japanese and English |
-| EN + RU | English and independent English-to-Russian translation |
-| JP + RU + EN | All three languages together |
+Start in Standard mode. Press **Alt+0** once, then follow any row from left to right. **Alt+F8** cycles through all seven combinations.
 
-English uses matching official dialogue from your Steam copy when available, with direct Japanese-to-English translations for unmatched lines. SGStudy uses the game's native dialogue window, including real fullscreen. Smart layout adapts to longer lines. You can also choose rows, columns, language order, font size, background opacity and reading aids.
+| Display | After Alt+0 | What you read |
+| --- | --- | --- |
+| JP | No further keys | Original Japanese |
+| RU | Alt+2 → Alt+1 | Russian translated from Japanese |
+| EN | Alt+3 → Alt+1 | English |
+| JP + RU | Alt+2 | Original Japanese with Russian |
+| JP + EN | Alt+3 | Original Japanese with English |
+| EN + RU | Alt+2 → Alt+3 → Alt+1 | English with Russian translated from the displayed English |
+| JP + RU + EN | Alt+2 → Alt+3 | Original Japanese, its Russian translation and English |
 
-![English layout controls](docs/assets/layout-en.webp)
+English uses matching official dialogue from your Steam copy where available. Unmatched lines have direct Japanese-to-English translations. When you switch from three languages to **EN + RU**, the Russian wording may change because its source changes.
+
+## Fullscreen and shortcuts
+
+In **SG Language Study**, choose **Play**. In the launcher, select **画面設定** (Screen Settings) → **フルスクリーン** (Fullscreen) → **決定** (Confirm) → **ゲームスタート**. With the game active, press **Alt+F1** to check that settings open. Press it again to close them. Shortcuts work in windowed mode too.
+
+- **Three languages feel crowded.** In Standard mode choose **Alt+F1 → Layout → Smart**. The first language usually stays on top. The other two share the lower row, with column widths and text size adjusted for the line. You can hide language labels or hiragana, change the language order, choose rows or columns and adjust the font, background opacity and dialogue expansion.
+- **Part of a long line is below the box.** Large fonts or limited expansion can require scrolling. Use **Alt+PgDn** and **Alt+PgUp**.
+- **Only Japanese appears.** Check during dialogue. Press **Alt+0**, then **Alt+3**. If the translation still doesn't appear, try windowed mode under **画面設定**. Use **Alt+F2** to switch to a compatibility panel below the scene. The panel also helps when the aspect ratio prevents reliable placement inside the dialogue box.
+- **Dialogue disappears in menus.** In [1.2.2](https://github.com/r314tive/steins-gate-language-study/releases/tag/v1.2.2), the translation hides during system, save, load and settings screens and returns when you resume reading.
+
+![SGStudy settings for text order, size and layout](docs/assets/layout-en.webp)
 
 ## Keyboard controls and study tools
 
 | Shortcut | Action |
-|---|---|
-| Alt+1, Alt+2, Alt+3 | Toggle Japanese, Russian, English |
+| --- | --- |
+| Alt+1 / Alt+2 / Alt+3 | Toggle Japanese, Russian or English |
 | Alt+0 | Restore the original Japanese view |
-| Alt+F8 | Cycle language modes |
-| Alt+F1 | Open or close layout settings |
-| Alt+↑/↓, Alt+←/→ | Select a setting and change its value |
-| Alt+F5 | Open the session dialogue history |
-| Alt+F6 | Japanese reading, Hepburn and vocabulary/grammar study |
-| Alt+F11 | Toggle hiragana |
-| Alt+PgUp/PgDn | Scroll long dialogue or the study log |
-| Alt+F9 | Hide or restore the mod |
-| Alt+F10 | Manual OCR for graphical text |
-| Alt+F2 | Native layout / compatibility panel |
-| Alt+F7 | Retry translation with an installed optional model |
+| Alt+F8 | Cycle language combinations |
+| Alt+F1 | Open or close study and layout settings |
+| Alt+↑/↓ or Alt+←/→ | Select a setting or change its value |
+| Alt+F2 | Switch between the native and compatibility layouts |
+| Alt+F5 | Open the current session’s dialogue history |
+| Alt+F6 | Open study notes for the current line |
+| Alt+F11 | Toggle hiragana in Standard mode or reveal Japanese for one line in the other study modes |
+| Mouse wheel | Scroll history or study notes |
+| Alt+PgUp / Alt+PgDn | Scroll long dialogue or the study log |
+| Alt+F9 | Hide or restore SGStudy |
+| Alt+F10 | Run OCR on text in images |
+| Alt+F7 | Retry a translation with an installed optional model |
 | Alt+F12 | Save the current phrase to a TSV file |
 
-Layout and language preferences are saved. The study log provides hiragana and Hepburn readings, Japanese morphological information and dictionary glosses, including Russian glosses where available. Known interface labels are translated alongside the original controls.
+You can also turn on translated labels alongside supported interface controls. SGStudy saves your language and layout preferences.
 
 ## Translation quality, compatibility and feedback
 
-SGStudy includes 81,811 unique pretranslated entries across JP→RU, JP→EN and EN→RU. Hy-MT3 30B translated with scene context. Coverage, formatting, character names, terminology and semantic similarity for longer passages were checked.
+SGStudy includes 81,811 unique entries across Japanese → Russian, Japanese → English and English → Russian. The unofficial Russian translation uses Hy-MT3 30B with scene context and subsequent edits. In [1.1.5](https://github.com/r314tive/steins-gate-language-study/releases/tag/v1.1.5), an AI-assisted review against the original Japanese revised 20,968 entries across the story branches.
 
-Version 1.1.5 revises 20,968 entries after a line-by-line check of the Russian story against the original Japanese. Read this revision in RU, JP + RU or JP + RU + EN. We replayed 34,080 unique script rows in seven modes and tested both a clean install and an upgrade from 1.1.4. To update, close the game and SGStudy, run the installer in your existing mod folder and choose **Prepare** again.
+During [1.2.2 testing](https://r314tive.github.io/steins-gate-language-study/#qa), all six endings registered in the game's Clear List at 1920×1080 fullscreen. The two affected ending transitions were replayed after the fix. In both, the final translation stays until you advance and clears before the credits. The Chapter 4 call prompt now leaves the date and contacts visible. [Earlier tests and revisions](README.md#translation-and-testing)
 
-On 1.1.3 we tested 19 fullscreen cases, both phone keypad sequences, the title and configuration menus. A separate skip run on 1.1.2 reached an ending and returned to the title screen after 107 scenes.
+[Report a bug or translation issue](https://github.com/r314tive/steins-gate-language-study/issues). Please include your version, scene, language combination, resolution and screen mode. A spoiler-free screenshot helps.
 
-For bugs or translation feedback, use [GitHub Issues](https://github.com/r314tive/steins-gate-language-study/issues). Please include the mod version, scene, language mode, display resolution and a screenshot if possible.
-
-SGStudy is an independent fan project by r314tive. A legally acquired copy of the original STEINS;GATE is required. Third-party component notices are included in the installer.
+SGStudy is an independent fan project by [r314tive](https://github.com/r314tive). You need your own copy of the original game on Steam. Third-party notices are included in the installer.
