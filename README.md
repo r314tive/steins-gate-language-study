@@ -5,7 +5,7 @@
   <a href="https://r314tive.github.io/steins-gate-language-study/ru/">[ RU ]</a>
   <a href="https://r314tive.github.io/steins-gate-language-study/#ja">[ 日本語 ]</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/r314tive/steins-gate-language-study/releases/latest"><strong>[ Download ]</strong></a>
+  <a href="https://github.com/r314tive/steins-gate-language-study/releases/latest"><strong>[ Download Slim 1.3.0 ]</strong></a>
   <a href="GUIDE.en.md">[ Guide ]</a>
   <a href="https://github.com/r314tive/steins-gate-language-study/issues">[ Issues ]</a>
 </p>
@@ -18,7 +18,7 @@
 
 **Steam版『STEINS;GATE』で英語・ロシア語を学ぶ。** 気になるセリフだけ日本語の原文と比べたり、表現の解説を読んだりできます。[日本語での導入と使い方](https://r314tive.github.io/steins-gate-language-study/#ja)
 
-**Steam guides** &nbsp; [English](https://steamcommunity.com/sharedfiles/filedetails/?id=3859409753) · [Русский](https://steamcommunity.com/sharedfiles/filedetails/?id=3859051453) · [日本語](https://steamcommunity.com/sharedfiles/filedetails/?id=3860665101)
+**Steam guides · 1.2.2** &nbsp; [English](https://steamcommunity.com/sharedfiles/filedetails/?id=3859409753) · [Русский](https://steamcommunity.com/sharedfiles/filedetails/?id=3859051453) · [日本語](https://steamcommunity.com/sharedfiles/filedetails/?id=3860665101)
 
 [![Akihabara in SGStudy 1.2.1, with Japanese and hiragana above Russian and English. Open the interactive preview.](docs/assets/akiba-triple.webp)](https://r314tive.github.io/steins-gate-language-study/#preview)
 
@@ -29,13 +29,15 @@
 ## How to install the mod on Steam
 
 1. Install the original [STEINS;GATE (2016)](https://store.steampowered.com/app/412830/) on Windows 10 or 11 x64. Close the game and keep Steam signed in. STEINS;GATE ELITE is unsupported.
-2. Open [**GitHub Releases**](https://github.com/r314tive/steins-gate-language-study/releases/latest). Under **Assets**, run the `SGStudy-Setup` file ending in `.exe`. Choose a short, separate folder outside the game, such as `D:\SGStudy`.
-3. Choose English, keep **Pretranslated corpus · recommended** and click **Prepare**. First setup needs internet for LunaHook and any missing Steam language packs. Allow about **6.6 GB for the game copy alone**, plus space for those downloads.
-4. Choose **Play** → **ゲームスタート**. For fullscreen, first select **画面設定 → フルスクリーン → 決定** in the launcher.
+2. Open [**SGStudy 1.3.0 Slim**](https://github.com/r314tive/steins-gate-language-study/releases/tag/v1.3.0). Under **Assets**, run `SGStudy-Setup-1.3.0-Slim.exe` (132.4 MB). Choose English and a **new, empty folder** outside the game and any previous SGStudy installation, such as `D:\SGStudySlim`.
+3. Keep **Pretranslated corpus · recommended**. Choose whether to share media before you click **Prepare**. First setup needs internet for LunaHook and any missing Steam language packs.
+4. Choose **Play** → **ゲームスタート**. For fullscreen, first select **画面設定 → フルスクリーン → 決定** in the launcher. Next time, open **SG Language Study Slim** with Steam running.
 
-The installer includes the story translations. After preparation, you can read offline without installing Python or downloading a language model.
+On the same NTFS volume as the separate Japanese Steam depot, Slim can save up to **6.54 GB** by sharing 84 media files through hard links. Do not edit the shared files. For an independent copy, clear **Share media** before you first click Prepare and allow **6.6 GB** for the game copy. On other volumes Slim makes an independent copy. In either case, allow extra space for the mod, LunaHook and any missing Steam language packs.
 
-**Updating?** Close the game and SGStudy, run the new installer in your existing SGStudy folder and click **Prepare** again.
+Story translations are included. After setup you can read offline without downloading a language model.
+
+You can keep [1.2.2](https://github.com/r314tive/steins-gate-language-study/releases/tag/v1.2.2) installed. Slim does not import your settings or saved phrases automatically. The Steam guides cover 1.2.2.
 
 ## Features
 
@@ -80,7 +82,11 @@ The installer includes the story translations. After preparation, you can read o
 
 ## Как включить русский язык в STEINS;GATE
 
-Установите оригинальную игру 2016 года в Steam на Windows 10 или 11 x64. Закройте игру и оставьте Steam запущенным. В разделе **Assets** [скачайте установщик SGStudy](https://github.com/r314tive/steins-gate-language-study/releases/latest) с расширением `.exe`. Выберите отдельную папку вне игры, оставьте «Готовые переводы» и нажмите «Подготовить». В первый раз нужен интернет. На одну только копию игры потребуется около 6,6 ГБ.
+Установите оригинальную игру 2016 года в Steam на Windows 10 или 11 x64. Закройте игру и оставьте Steam запущенным. В разделе **Assets** [скачайте SGStudy 1.3.0 Slim](https://github.com/r314tive/steins-gate-language-study/releases/tag/v1.3.0) и запустите `SGStudy-Setup-1.3.0-Slim.exe` (132,4 МБ). Выберите **новую пустую папку** вне игры и прежней установки SGStudy.
+
+Если Slim и отдельный японский пакет Steam находятся на одном разделе NTFS, можно сэкономить до **6,54 ГБ**. Мод использует жёсткие ссылки на 84 медиафайла. Не редактируйте общие файлы вручную. Для независимой копии перед первой подготовкой снимите галочку **«Делиться архивами и видео»**. Если раздел другой, мод сделает независимую копию автоматически. Для неё нужно **6,6 ГБ**. В любом случае оставьте место для мода, LunaHook и недостающих языковых пакетов Steam.
+
+Оставьте «Готовые переводы» и нажмите «Подготовить». В первый раз нужен интернет. Для запуска используйте ярлык **SG Language Study Slim**.
 
 Нажмите **«Играть» → ゲームスタート**. Для полного экрана сначала выберите **画面設定 → フルスクリーン → 決定**. На любой реплике в обычном режиме нажмите **Alt+0**, чтобы вернуть японский оригинал. Дальше нажимайте сочетания по очереди.
 
@@ -100,7 +106,7 @@ The installer includes the story translations. After preparation, you can read o
 
 Если хотите учить английский или русский с пояснениями на японском, в первой строке **Alt+F1** выберите **英語を学ぶ** или **ロシア語を学ぶ**. Закройте меню, скройте японский через **Alt+1** и нажмите **Alt+F11**, чтобы подсмотреть оригинал одной реплики. Для возврата в обычный режим выберите **通常**.
 
-Для обновления закройте игру и SGStudy, укажите установщику прежнюю папку мода и снова нажмите «Подготовить».
+[Версию 1.2.2](https://github.com/r314tive/steins-gate-language-study/releases/tag/v1.2.2) можно оставить. Настройки и сохранённые фразы в Slim автоматически не переносятся. Руководства Steam описывают 1.2.2.
 
 [Установка](https://r314tive.github.io/steins-gate-language-study/ru/#install) · [Клавиши и режимы](https://r314tive.github.io/steins-gate-language-study/ru/#controls) · [Частые вопросы](https://r314tive.github.io/steins-gate-language-study/ru/#faq) · [Проверки](https://r314tive.github.io/steins-gate-language-study/ru/#qa)
 
@@ -110,7 +116,7 @@ SGStudy includes **81,811 unique entries** across JP → RU, JP → EN and EN �
 
 **[1.2.2](https://github.com/r314tive/steins-gate-language-study/releases/tag/v1.2.2) · Menus, phone and endings** — Dialogue translations now hide in menus. The Chapter 4 call prompt leaves the date and contacts visible. In two endings the last translation stays until you advance, then clears for the credits.
 
-All six endings appeared in the game's Clear List during fullscreen tests at 1920×1080. Both affected transitions were replayed after the fix. Separate layout tests covered 30,370 story entries at 1080p, 720p and 450p with the default three-language settings. The test upgrade from 1.2.1 preserved settings, layout, saved phrases and the translation cache. [Test notes](https://r314tive.github.io/steins-gate-language-study/#qa)
+During 1.2.2 testing, all six endings appeared in the game's Clear List during fullscreen tests at 1920×1080. Both affected transitions were replayed after the fix. Separate layout tests covered 30,370 story entries at 1080p, 720p and 450p with the default three-language settings. The test upgrade from 1.2.1 preserved settings, layout, saved phrases and the translation cache. [Test notes](https://r314tive.github.io/steins-gate-language-study/#qa)
 
 <details>
 <summary><strong>Earlier releases · 1.1.2 through 1.2.1</strong></summary>

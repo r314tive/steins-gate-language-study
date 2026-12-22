@@ -1,8 +1,8 @@
 <p align="center">
   <a href="README.md">[ SGStudy ]</a>
   <a href="https://r314tive.github.io/steins-gate-language-study/#preview">[ Preview ]</a>
-  <a href="https://github.com/r314tive/steins-gate-language-study/releases/latest"><strong>[ Download ]</strong></a>
-  &nbsp; · &nbsp; Steam
+  <a href="https://github.com/r314tive/steins-gate-language-study/releases/latest"><strong>[ Download Slim 1.3.0 ]</strong></a>
+  &nbsp; · &nbsp; Steam guides (1.2.2)
   <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3859409753">[ EN ]</a>
   <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3859051453">[ RU ]</a>
   <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3860665101">[ 日本語 ]</a>
@@ -21,13 +21,15 @@
 You'll need the original [STEINS;GATE on Steam](https://store.steampowered.com/app/412830/) (2016, App 412830) and Windows 10 or 11 x64. STEINS;GATE ELITE is unsupported.
 
 1. Install the game, then close it. Keep Steam running and signed in.
-2. On the [latest release](https://github.com/r314tive/steins-gate-language-study/releases/latest), open **Assets** and run the `.exe` starting with `SGStudy-Setup`. Choose English and a short path outside the game folder, such as `D:\SGStudy`.
-3. Leave **Pretranslated corpus · recommended** selected. Click **Prepare**. Keep the internet connected for LunaHook and any missing Steam language packs.
-4. Choose **Play**, then **ゲームスタート** in the Japanese launcher. For later sessions, start **SG Language Study** with Steam running.
+2. Open [**SGStudy 1.3.0 Slim**](https://github.com/r314tive/steins-gate-language-study/releases/tag/v1.3.0). Under **Assets**, run `SGStudy-Setup-1.3.0-Slim.exe` (132.4 MB). Choose English and a **new, empty folder** outside the game and any previous SGStudy installation, such as `D:\SGStudySlim`.
+3. Keep **Pretranslated corpus · recommended**. Choose whether to share media before you click **Prepare**. First setup needs internet for LunaHook and any missing Steam language packs.
+4. Choose **Play** → **ゲームスタート**. For fullscreen, first select **画面設定 → フルスクリーン → 決定** in the launcher. Next time, open **SG Language Study Slim** with Steam running.
 
-Preparation creates a Japanese game copy and an English dialogue index from your own Steam files. Allow about **6.6 GB for the game copy** plus room for any downloads. The installer includes the story translations. You can read offline after setup. Extra models are optional for text detected in images.
+On the same NTFS volume as the separate Japanese Steam depot, Slim can save up to **6.54 GB** by sharing 84 media files through hard links. Do not edit the shared files. For an independent copy, clear **Share media** before you first click Prepare and allow **6.6 GB** for the game copy. On other volumes Slim makes an independent copy. In either case, allow extra space for the mod, LunaHook and any missing Steam language packs.
 
-**To update**, close the game and SGStudy. Run the new installer, choose your existing mod folder and click **Prepare** again. The test upgrade from 1.2.1 to 1.2.2 kept study settings, layout preferences, saved phrases and cached translations.
+Story translations are included. After setup you can read offline without downloading a language model.
+
+You can keep [1.2.2](https://github.com/r314tive/steins-gate-language-study/releases/tag/v1.2.2) installed. Slim does not import your settings or saved phrases automatically. The Steam guides cover 1.2.2.
 
 ## How to turn on Japanese and English dual subtitles
 
@@ -67,7 +69,7 @@ SGStudy uses the readings provided by the script and estimates the rest. The est
 If you choose **日本語** in Setup and have no saved settings, SGStudy starts with English above Japanese. You can switch study modes from any setup language.
 
 1. Open **Alt+F1**. On the first row, starting from Standard, use **Alt+→** for **英語を学ぶ** (English) or **Alt+←** for **ロシア語を学ぶ** (Russian). Close settings with **Alt+F1**.
-2. Press **Alt+1** to hide Japanese. **Alt+F11** reveals the original for this line. Press it again or advance to hide the original.
+2. Press **Alt+1** to hide Japanese. With the panels closed and OCR off, **Alt+F11** reveals the original for this line. Press it again or advance to hide the original.
 3. **Alt+F6** shows both texts and any Japanese notes. For example, **ни звука** means **物音ひとつない**. Some Russian headwords show stress. Some lines have no notes.
 4. Choose **通常** on the first row to return to Standard. Each mode remembers its own layout.
 
@@ -89,12 +91,12 @@ English uses matching official dialogue from your Steam copy where available. Un
 
 ## Fullscreen and shortcuts
 
-In **SG Language Study**, choose **Play**. In the launcher, select **画面設定** (Screen Settings) → **フルスクリーン** (Fullscreen) → **決定** (Confirm) → **ゲームスタート**. With the game active, press **Alt+F1** to check that settings open. Press it again to close them. Shortcuts work in windowed mode too.
+In **SG Language Study Slim**, choose **Play**. In the launcher, select **画面設定** (Screen Settings) → **フルスクリーン** (Fullscreen) → **決定** (Confirm) → **ゲームスタート**. With the game active, press **Alt+F1** to check that settings open. Press it again to close them. Shortcuts work in windowed mode too.
 
 - **Three languages feel crowded.** In Standard mode choose **Alt+F1 → Layout → Smart**. The first language usually stays on top. The other two share the lower row, with column widths and text size adjusted for the line. You can hide language labels or hiragana, change the language order, choose rows or columns and adjust the font, background opacity and dialogue expansion.
 - **Part of a long line is below the box.** Large fonts or limited expansion can require scrolling. Use **Alt+PgDn** and **Alt+PgUp**.
 - **Only Japanese appears.** Check during dialogue. Press **Alt+0**, then **Alt+3**. If the translation still doesn't appear, try windowed mode under **画面設定**. Use **Alt+F2** to switch to a compatibility panel below the scene. The panel also helps when the aspect ratio prevents reliable placement inside the dialogue box.
-- **Dialogue disappears in menus.** In [1.2.2](https://github.com/r314tive/steins-gate-language-study/releases/tag/v1.2.2), the translation hides during system, save, load and settings screens and returns when you resume reading.
+- **Dialogue disappears in menus.** As of [1.2.2](https://github.com/r314tive/steins-gate-language-study/releases/tag/v1.2.2), the translation hides during system, save, load and settings screens and returns when you resume reading.
 
 ![SGStudy settings for text order, size and layout](docs/assets/layout-en.webp)
 
@@ -114,7 +116,7 @@ In **SG Language Study**, choose **Play**. In the launcher, select **画面設�
 | Mouse wheel | Scroll history or study notes |
 | Alt+PgUp / Alt+PgDn | Scroll long dialogue or the study log |
 | Alt+F9 | Hide or restore SGStudy |
-| Alt+F10 | Run OCR on text in images |
+| Alt+F10 | Toggle continuous OCR for text in images |
 | Alt+F7 | Retry a translation with an installed optional model |
 | Alt+F12 | Save the current phrase to a TSV file |
 
