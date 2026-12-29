@@ -1,7 +1,7 @@
 <p align="center">
   <a href="README.md">[ SGStudy ]</a>
   <a href="https://r314tive.github.io/steins-gate-language-study/#preview">[ Preview ]</a>
-  <a href="https://github.com/r314tive/steins-gate-language-study/releases/latest"><strong>[ Download Slim 1.3.0 ]</strong></a>
+  <a href="https://github.com/r314tive/steins-gate-language-study/releases/latest"><strong>[ Download Slim 1.3.1 ]</strong></a>
   &nbsp; · &nbsp; Steam guides (1.2.2)
   <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3859409753">[ EN ]</a>
   <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3859051453">[ RU ]</a>
@@ -21,7 +21,7 @@
 You'll need the original [STEINS;GATE on Steam](https://store.steampowered.com/app/412830/) (2016, App 412830) and Windows 10 or 11 x64. STEINS;GATE ELITE is unsupported.
 
 1. Install the game, then close it. Keep Steam running and signed in.
-2. Open [**SGStudy 1.3.0 Slim**](https://github.com/r314tive/steins-gate-language-study/releases/tag/v1.3.0). Under **Assets**, run `SGStudy-Setup-1.3.0-Slim.exe` (132.4 MB). Choose English and a **new, empty folder** outside the game and any previous SGStudy installation, such as `D:\SGStudySlim`.
+2. Open [**SGStudy 1.3.1 Slim**](https://github.com/r314tive/steins-gate-language-study/releases/tag/v1.3.1). Under **Assets**, run `SGStudy-Setup-1.3.1-Slim.exe` (132.4 MB). Choose English and a **new, empty folder** outside the game and any previous SGStudy installation, such as `D:\SGStudySlim`.
 3. Keep **Pretranslated corpus · recommended**. Choose whether to share media before you click **Prepare**. First setup needs internet for LunaHook and any missing Steam language packs.
 4. Choose **Play** → **ゲームスタート**. For fullscreen, first select **画面設定 → フルスクリーン → 決定** in the launcher. Next time, open **SG Language Study Slim** with Steam running.
 

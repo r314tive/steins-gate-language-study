@@ -5,7 +5,7 @@
   <a href="https://r314tive.github.io/steins-gate-language-study/ru/">[ RU ]</a>
   <a href="https://r314tive.github.io/steins-gate-language-study/#ja">[ 日本語 ]</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/r314tive/steins-gate-language-study/releases/latest"><strong>[ Download Slim 1.3.0 ]</strong></a>
+  <a href="https://github.com/r314tive/steins-gate-language-study/releases/latest"><strong>[ Download Slim 1.3.1 ]</strong></a>
   <a href="GUIDE.en.md">[ Guide ]</a>
   <a href="https://github.com/r314tive/steins-gate-language-study/issues">[ Issues ]</a>
 </p>
@@ -29,7 +29,7 @@
 ## How to install the mod on Steam
 
 1. Install the original [STEINS;GATE (2016)](https://store.steampowered.com/app/412830/) on Windows 10 or 11 x64. Close the game and keep Steam signed in. STEINS;GATE ELITE is unsupported.
-2. Open [**SGStudy 1.3.0 Slim**](https://github.com/r314tive/steins-gate-language-study/releases/tag/v1.3.0). Under **Assets**, run `SGStudy-Setup-1.3.0-Slim.exe` (132.4 MB). Choose English and a **new, empty folder** outside the game and any previous SGStudy installation, such as `D:\SGStudySlim`.
+2. Open [**SGStudy 1.3.1 Slim**](https://github.com/r314tive/steins-gate-language-study/releases/tag/v1.3.1). Under **Assets**, run `SGStudy-Setup-1.3.1-Slim.exe` (132.4 MB). Choose English and a **new, empty folder** outside the game and any previous SGStudy installation, such as `D:\SGStudySlim`.
 3. Keep **Pretranslated corpus · recommended**. Choose whether to share media before you click **Prepare**. First setup needs internet for LunaHook and any missing Steam language packs.
 4. Choose **Play** → **ゲームスタート**. For fullscreen, first select **画面設定 → フルスクリーン → 決定** in the launcher. Next time, open **SG Language Study Slim** with Steam running.
 
@@ -82,7 +82,9 @@ You can keep [1.2.2](https://github.com/r314tive/steins-gate-language-study/rele
 
 ## Как включить русский язык в STEINS;GATE
 
-Установите оригинальную игру 2016 года в Steam на Windows 10 или 11 x64. Закройте игру и оставьте Steam запущенным. В разделе **Assets** [скачайте SGStudy 1.3.0 Slim](https://github.com/r314tive/steins-gate-language-study/releases/tag/v1.3.0) и запустите `SGStudy-Setup-1.3.0-Slim.exe` (132,4 МБ). Выберите **новую пустую папку** вне игры и прежней установки SGStudy.
+Установите оригинальную игру 2016 года в Steam на Windows 10 или 11 x64. Закройте игру и оставьте Steam запущенным. В разделе **Assets** [скачайте SGStudy 1.3.1 Slim](https://github.com/r314tive/steins-gate-language-study/releases/tag/v1.3.1) и запустите `SGStudy-Setup-1.3.1-Slim.exe` (132,4 МБ). Выберите **новую пустую папку** вне игры и прежней установки SGStudy.
+
+**[Просто играть на русском](RU.md)** — на шаге дополнительных задач поставьте одноимённую галочку. С первой реплики останется только русский текст. Меню игры останется на японском.
 
 Если Slim и отдельный японский пакет Steam находятся на одном разделе NTFS, можно сэкономить до **6,54 ГБ**. Мод использует жёсткие ссылки на 84 медиафайла. Не редактируйте общие файлы вручную. Для независимой копии перед первой подготовкой снимите галочку **«Делиться архивами и видео»**. Если раздел другой, мод сделает независимую копию автоматически. Для неё нужно **6,6 ГБ**. В любом случае оставьте место для мода, LunaHook и недостающих языковых пакетов Steam.
 
