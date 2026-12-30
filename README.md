@@ -5,7 +5,7 @@
   <a href="https://r314tive.github.io/steins-gate-language-study/ru/">[ RU ]</a>
   <a href="https://r314tive.github.io/steins-gate-language-study/#ja">[ 日本語 ]</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/r314tive/steins-gate-language-study/releases/latest"><strong>[ Download Slim 1.4.0 ]</strong></a>
+  <a href="https://github.com/r314tive/steins-gate-language-study/releases/latest"><strong>[ Download Slim 1.5.0 ]</strong></a>
   <a href="GUIDE.en.md">[ Guide ]</a>
   <a href="https://github.com/r314tive/steins-gate-language-study/issues">[ Issues ]</a>
 </p>
@@ -29,13 +29,19 @@
 ## How to install the mod on Steam
 
 1. Install the original [STEINS;GATE (2016)](https://store.steampowered.com/app/412830/) on Windows 10 or 11 x64. Close the game and keep Steam signed in. STEINS;GATE ELITE is unsupported.
-2. Open [**SGStudy 1.4.0 Slim**](https://github.com/r314tive/steins-gate-language-study/releases/tag/v1.4.0). Under **Assets**, run `SGStudy-Setup-1.4.0-Slim.exe` (133.9 MB). Choose English and a **new, empty folder** outside the game and any previous SGStudy installation, such as `D:\SGStudySlim`.
+2. Open [**SGStudy 1.5.0 Slim**](https://github.com/r314tive/steins-gate-language-study/releases/tag/v1.5.0). Under **Assets**, run `SGStudy-Setup-1.5.0-Slim.exe` (134.8 MB). Choose English and a **new, empty folder** outside the game and any previous SGStudy installation, such as `D:\SGStudySlim`.
 3. Keep **Pretranslated corpus · recommended**. Choose whether to share media before you click **Prepare**. First setup needs internet for LunaHook and any missing Steam language packs.
-4. Choose **Play** → **ゲームスタート**. For fullscreen, first select **画面設定 → フルスクリーン → 決定** in the launcher. Next time, open **SG Language Study Slim 1.4** with Steam running.
+4. Choose **Play** → **ゲームスタート**. For fullscreen, first select **画面設定 → フルスクリーン → 決定** in the launcher. Next time, open **SG Language Study Slim 1.5** with Steam running.
 
-**Russian menus.** Select **Play in Russian (dialogue and game menus)** for Russian-only dialogue and menus. For other dialogue languages, tick **Russian game menus without OCR** during preparation. The game draws the menus, highlights, settings, help and 224 glossary entries. The separate launcher, phone, in-game backlog entries and some artwork remain Japanese.
+**Russian interface.** Select **Play in Russian (menus, dialogue, phone and backlog)** for Russian-only play. To keep your preferred dialogue languages, enable **Russian menus, phone and backlog without OCR** during preparation. This covers the [phone](docs/assets/phone-ru.png), email replies, the [F2 backlog](docs/assets/backlog-ru.png), the [side menu](docs/assets/sidebar-ru.png), settings, help and 224 glossary entries. The external launcher and some artwork remain Japanese.
 
-**Already on Slim 1.3.1 or 1.3.2?** Use the [standalone menu patch](https://github.com/r314tive/steins-gate-language-study/releases/download/v1.4.0/SGStudy-Menu-RU-1.3.x.zip) with a prepared installation. Close the game, launcher and mod. Extract the entire `SGStudy-Menu-RU` folder next to `Start Study.cmd` and run `Menu-RU.cmd` inside it. Use `Menu-Original.cmd` there to undo the patch before preparing the old version again. Keep the patch out of Steam and 1.4.0. Both commands are built into 1.4.0.
+Press **1** for the side menu, **F2** for the game's own backlog or **Z** for the phone when the story allows it. Open a new message as soon as the envelope appears. Use the up and down arrows to pick a blue underlined phrase and **Enter** to reply. **Backspace** cancels a draft.
+
+**Staying on Slim 1.3.1 or 1.3.2?** Use the [standalone menu add-on](https://github.com/r314tive/steins-gate-language-study/releases/download/v1.5.0/SGStudy-Menu-RU-1.3.x-retry.zip) in a prepared installation. Close the game, launcher and mod. Extract the entire `SGStudy-Menu-RU` folder next to `Start Study.cmd` and run `Menu-RU.cmd` inside it. Use `Menu-Original.cmd` there before preparing the old version again or removing the add-on.
+
+**Staying on Slim 1.4.0?** The [first-run fix](https://github.com/r314tive/steins-gate-language-study/releases/download/v1.5.0/SGStudy-Menu-1.4.0-retry.zip) helps if enabling Russian menus was interrupted. Check the original `menu_ru.py` against the SHA-256 in the archive's README and back it up before replacing it. Close the game, launcher and mod before making changes. Retry `Menu-RU.cmd` in the mod folder.
+
+Both ZIPs address interrupted menu setup. Install **1.5.0** separately for the new phone, backlog and fonts. It already includes the recovery fix.
 
 On the same NTFS volume as the Japanese Steam depot, Slim can share files through hard links. Avoid editing shared files. To keep a separate copy, clear **Share media with the Japanese Steam depot** before the first preparation. Allow about **9 GB** for an independent setup plus any missing Steam language packs.
 
@@ -88,15 +94,17 @@ You can keep older installations. Settings and saved phrases stay in their origi
 
 **[Просто играть на русском](RU.md)**
 
-Теперь игра сама рисует русские кнопки и подсветку. Переведены главное меню, настройки, системные окна, справка и 224 статьи словаря. Лаунчер, телефон, текст игрового журнала и часть иллюстраций остаются на японском.
+В 1.5.0 на русском доступны телефон, ответы на письма, форум, игровой журнал и все 12 пунктов бокового меню. Переработаны шрифты. Меню, подсветку, настройки, справку и 224 статьи словаря рисует сама игра. Для этих экранов OCR не требуется. Отдельный лаунчер и часть надписей на картинках остаются на японском.
 
-[![Главное меню SGStudy 1.4.0 в игре](docs/assets/menu-ru.png)](RU.md)
+[![Контакты на русском в телефоне Окабэ](docs/assets/phone-ru.png)](RU.md)
 
-**Новая установка.** Установите оригинальную STEINS;GATE 2016 года в Steam на Windows 10 или 11 x64. Закройте игру и оставьте Steam запущенным. В разделе **Assets** [скачайте SGStudy 1.4.0 Slim](https://github.com/r314tive/steins-gate-language-study/releases/tag/v1.4.0) и запустите `SGStudy-Setup-1.4.0-Slim.exe` (133,9 МБ). Выберите новую пустую папку вне игры и старой установки.
+[Главное меню](docs/assets/menu-ru.png) · [Журнал F2](docs/assets/backlog-ru.png) · [Боковое меню](docs/assets/sidebar-ru.png) · [Как ответить на письмо](RU.md#как-ответить-на-письмо)
 
-На шаге дополнительных задач отметьте **«Просто играть на русском»**. В окне подготовки проверьте галочку **«Русское меню игры без OCR»**, оставьте **«Готовые переводы»** и нажмите **«Подготовить»**. Можно включить только меню, сохранив несколько языков в диалогах. Для первой подготовки нужен интернет. Для запуска используйте ярлык **SG Language Study Slim 1.4**.
+**Новая установка.** Установите оригинальную STEINS;GATE 2016 года в Steam на Windows 10 или 11 x64. Закройте игру и оставьте Steam запущенным. [Скачайте SGStudy 1.5.0 Slim](https://github.com/r314tive/steins-gate-language-study/releases/download/v1.5.0/SGStudy-Setup-1.5.0-Slim.exe) (134,8 МБ) и выберите новую пустую папку вне игры и старой установки.
 
-**Уже играете на 1.3.1 или 1.3.2?** [Скачайте только патч меню](https://github.com/r314tive/steins-gate-language-study/releases/download/v1.4.0/SGStudy-Menu-RU-1.3.x.zip) (1,6 МБ). Закройте игру, лаунчер и SGStudy. Распакуйте папку `SGStudy-Menu-RU` рядом со `Start Study.cmd` и запустите внутри неё `Menu-RU.cmd`. Для отката там же есть `Menu-Original.cmd`. [Как вернуть японское меню и сколько места нужно](RU.md).
+На шаге дополнительных задач отметьте **«Просто играть на русском»**. В окне подготовки проверьте галочку **«Русское меню, телефон и журнал без OCR»**, оставьте **«Готовые переводы»** и нажмите **«Подготовить»**. Для многоязычных диалогов включите только галочку интерфейса при подготовке. Для первой подготовки нужен интернет. В дальнейшем используйте ярлык **SG Language Study Slim 1.5**.
+
+**Для старых установок** есть [русское меню для Slim 1.3.1 и 1.3.2](https://github.com/r314tive/steins-gate-language-study/releases/download/v1.5.0/SGStudy-Menu-RU-1.3.x-retry.zip) и [исправление прерванного включения меню для 1.4.0](https://github.com/r314tive/steins-gate-language-study/releases/download/v1.5.0/SGStudy-Menu-1.4.0-retry.zip). В 1.5.0 оба исправления уже включены. [Инструкция для каждой версии и возврат к оригиналу](RU.md#патчи-для-предыдущих-версий).
 
 Нажмите **«Играть» → ゲームスタート**. Для полного экрана сначала выберите **画面設定 → フルスクリーン → 決定**. На любой реплике в обычном режиме нажмите **Alt+0**, чтобы вернуть японские реплики. Дальше нажимайте сочетания по очереди.
 
@@ -110,7 +118,7 @@ You can keep older installations. Settings and saved phrases stay in their origi
 
 **Откуда берётся русский текст?** В режимах RU, JP + RU и JP + RU + EN перевод сделан с японского. В паре EN + RU переведена сама английская реплика, поэтому формулировки могут отличаться.
 
-**Alt+F8** переключает все семь сочетаний. **Alt+F6** открывает разбор фразы, **Alt+F5** — журнал. Оба окна можно листать колёсиком. В обычном режиме **Alt+F11** показывает хирагану рядом с переводом. В меню **Alt+F1 → Произношение** можно выбрать латиницу, кириллицу или обе подсказки.
+**Alt+F8** переключает все семь сочетаний. **Alt+F6** открывает разбор фразы, **Alt+F5** — историю переводов SGStudy. Сам игровой журнал открывается по **F2**. Оба окна можно листать колёсиком. В обычном режиме **Alt+F11** показывает хирагану рядом с переводом. В меню **Alt+F1 → Произношение** можно выбрать латиницу, кириллицу или обе подсказки.
 
 Для трёх языков попробуйте **Alt+F1 → Расположение → Умное**. Первый язык обычно остаётся сверху, ширина колонок под ним зависит от длины текста. **Alt+F2** переносит перевод в полосу под кадром.
 
@@ -123,6 +131,8 @@ You can keep older installations. Settings and saved phrases stay in their origi
 ## Translation and testing
 
 SGStudy includes **81,811 unique entries** across JP → RU, JP → EN and EN → RU. It uses official English from your Steam copy where a line matches and translates unmatched lines from Japanese. The unofficial Russian text began as a machine translation by Hy-MT3 30B with scene context. An AI-assisted review against the Japanese script revised **20,968 entries** in 1.1.5.
+
+**[1.5.0](https://github.com/r314tive/steins-gate-language-study/releases/tag/v1.5.0) · Russian phone and backlog** — In-game tests covered the phone, two different reply drafts and a sent message, all 12 side-menu selections and backlog scrolling in a 1280×720 window and 1920×1080 fullscreen. Navigation used test input. The supplied input module was present for the start screen and an Alt+F1 panel test using simulated commands and focus. Physical keyboard delivery and a full story replay remain untested in 1.5.0.
 
 **[1.4.0](https://github.com/r314tive/steins-gate-language-study/releases/tag/v1.4.0) · Native Russian menus** — Tested in the game at 1280×720 and in 1920×1080 fullscreen. Menu navigation used a test input module. The bundled input module was checked at the initial Enter prompt. Physical Alt shortcuts in fullscreen remain unverified.
 
